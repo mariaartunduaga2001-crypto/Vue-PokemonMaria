@@ -1,19 +1,19 @@
 <template>
   <div class="zone-lobby-container">
     <h1 class="zone-title">
-      Lobby de Zona {{ id }} - {{ zone.nombre }}
+      Zona Lobby {{ id }} - {{ zone.nombre }}
     </h1>
 
     <!-- NPCs disponibles -->
     <section class="npc-section">
-      <h2>NPCs disponibles</h2>
+      <h2>NPCs Disponibles</h2>
 
       <ul>
-        <li v-for="npc in npcs" :key="npc.id">
+        <li v-for="npc  in npcs" :key="npc.id">
           {{ npc.nombre }} - {{ npc.rol }}
           <span v-if="avisosNPC[npc.id]"> (se ira en {{ avisosNPC[npc.id] }}) </span>
           <button class="npc-btn" @click="interactuarNPC(npc.nombre)">
-            Interactuar
+            Hablar
           </button>
         </li>
       </ul>
@@ -22,23 +22,23 @@
       <div class="npc-controls">
         <input v-model="nombreNPC" placeholder="Nombre del NPC" class="npc-input" />
         <button class="npc-btn" @click="agregarNPCConNombre">
-          Agregar NPC Visitante
+          Agregar Npc Personalizado
         </button>
         <button class="npc-btn" @click="agregarNPCRandom">
-          NPC Visitante
+          Agregar Npc Visitante
         </button>
       </div>
     </section>
 
     <!-- Entrenadores online -->
     <section class="trainers-section">
-      <h2>Entrenadores en línea</h2>
+      <h2>Entrenadores Disponibles</h2>
 
       <!-- SWITCH -->
       <div class="switch-container">
         <label>
           <input type="checkbox" v-model="mostrarEntrenadores" />
-          Mostrar entrenadores
+          Mostrar Entrenadores
         </label>
       </div>
 
@@ -60,7 +60,7 @@
     <!-- Acciones rápidas -->
     <section class="actions-section">
       <button @click="iniciarCaptura">Capturar Pokémon</button>
-      <button @click="verMisiones">Ver misiones</button>
+      <button @click="verMisiones">Ver Misiones</button>
     </section>
 
     <!-- ESTADO CAPTURA -->
@@ -73,12 +73,12 @@
     </p>
 
     <button class="back-btn" @click="volverAlMapa">
-      ⬅ Volver
+      Atrás
     </button>
 
     <!-- BOTÓN BATALLA SOLO SI HAY POKÉMON -->
     <button v-if="pokemonEncontrado" class="pvp-btn" @click="$router.push('/pvp')">
-      ⚔ Iniciar Batalla Pokémon
+      ⚔ Batalla Pokémon
     </button>
   </div>
 </template>

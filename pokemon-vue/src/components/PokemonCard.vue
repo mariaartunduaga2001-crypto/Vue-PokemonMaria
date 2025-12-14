@@ -37,7 +37,7 @@
     }
 
     .poke-img {
-      width: 110px;
+      width: 180px;
       filter: drop-shadow(0 0 12px #00e5ff);
     }
 

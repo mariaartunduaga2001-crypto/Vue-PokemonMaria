@@ -4,29 +4,24 @@
 
     <!-- Menú de navegación -->
     <nav class="menu">
-      <router-link to="/seleccionar">Seleccionar Pokémon</router-link>
+      <router-link to="/seleccionar">Escoge Pokémon</router-link>
       <router-link to="/map">Mapa</router-link>
       <router-link to="/missions">Misiones</router-link>
-      <router-link to="/pvp">PVP</router-link>
+      <router-link to="/pvp">Batalla</router-link>
     </nav>
 
     <!-- Tarjetas Pokémon SOLO en ruta /seleccionar -->
     <div v-if="$route.name === 'pokemon-select'" class="select-container">
       <div class="pokedex-frame">
-        <h2 class="title">Selecciona tu Pokémon</h2>
+        <h2 class="title">Escoge tu Pokémon</h2>
 
         <div class="cards">
-          <PokemonCard
-            v-for="poke in pokemons"
-            :key="poke.nombre"
-            :nombre="poke.nombre"
-            :sprite="poke.sprite"
-            :tipo="poke.tipo"
-          />
+          <PokemonCard v-for="poke in pokemons" :key="poke.nombre" :nombre="poke.nombre" :sprite="poke.sprite"
+            :tipo="poke.tipo" />
         </div>
 
         <button class="back-btn" @click="$router.push('/')">
-          ⬅ Volver
+          Atrás
         </button>
       </div>
     </div>
@@ -50,14 +45,14 @@ export default {
           tipo: "Eléctrico",
         },
         {
-          nombre: "Charmander",
-          sprite: "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png",
-          tipo: "Fuego",
+          nombre: "Eevee",
+          sprite: "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/133.png",
+          tipo: "Normal",
         },
         {
-          nombre: "Squirtle",
-          sprite: "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png",
-          tipo: "Agua",
+          nombre: "Gengar",
+          sprite: "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png",
+          tipo: "Fantasma/Veneno",
         },
       ],
     };

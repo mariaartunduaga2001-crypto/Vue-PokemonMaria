@@ -1,17 +1,17 @@
 <template>
   <div class="pvp-container">
-    <h1 class="title">Modo PVP</h1>
+    <h1 class="title">Batalla</h1>
 
     <div class="pvp-menu">
-      <button>Batalla Rápida</button>
-      <button>Reto Aleatorio</button>
-      <button>Clasificatoria</button>
+      <button>Captura Pokémon</button>
+      <button>Reto Entrenador</button>
+      <button>Ranked</button>
     </div>
 
-    <p class="desc">*Esta sección estará disponible en un futuro*</p>
+    <p class="desc">*Modulo Disponible en un futuro*</p>
   </div>
   <button class="back-btn" @click="$router.push('/')">
-      ⬅ Volver
+      Atrás
     </button>
 </template>
 

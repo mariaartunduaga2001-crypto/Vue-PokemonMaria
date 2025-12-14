@@ -1,6 +1,6 @@
 <template>
   <div class="map-container">
-    <h2 class="map-title">Mapa Principal</h2>
+    <h2 class="map-title">Mapa</h2>
 
     <div class="zones">
       <div
@@ -28,7 +28,7 @@
 
     <!-- BOTÓN VOLVER -->
     <button class="back-btn" @click="$router.push('/')">
-      ⬅ Volver al Mapa
+      Atrás
     </button>
   </div>
 </template>

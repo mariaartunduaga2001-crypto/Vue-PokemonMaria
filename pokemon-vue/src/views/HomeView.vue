@@ -2,10 +2,10 @@
   <div class="home-container">
     <div class="panel">
       <h1 class="title">Pokédex</h1>
-      <p class="subtitle">By Derek</p>
+      <p class="subtitle">By Maria</p>
 
       <router-link to="/seleccionar" class="start-btn">
-        ✦ Escoger Pokemon
+        ✦ Escoger Pokemon ✦
       </router-link>
     </div>
   </div>

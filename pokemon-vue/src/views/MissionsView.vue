@@ -3,15 +3,15 @@
     <h1 class="title">Misiones Disponibles</h1>
 
     <ul class="mission-list">
-      <li>🟡 Capturar 5 Pokémon</li>
-      <li>🔵 Explorar la Zona 1</li>
-      <li>🔴 Ganar una batalla rápida</li>
+      <<li>🟡 Vencer en Batalla 5 Pokémons</li>
+      <li>🔵 Desbloqueas Zona 2</li>
+      <li>🔴 Ganar una batalla En Zona 1</li>
     </ul>
 
-    <p class="desc">* Contenido en desarrollo para próximos Sprints *</p>
+    <p class="desc">*Modulo Disponible en un futuro*</p>
   </div>
   <button class="back-btn" @click="$router.push('/')">
-      ⬅ Volver
+    Atrás
     </button>
 </template>
 
