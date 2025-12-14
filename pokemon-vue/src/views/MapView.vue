@@ -28,7 +28,7 @@
 
     <!-- BOTÓN VOLVER -->
     <button class="back-btn" @click="$router.push('/')">
-      ⬅ Volver al Mapa
+      Atrás
     </button>
   </div>
 </template>

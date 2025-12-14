@@ -1,17 +1,17 @@
 <template>
   <div class="zone-lobby-container">
     <h1 class="zone-title">
-      Lobby de Zona {{ id }} - {{ zone.nombre }}
+      Zona Lobby {{ id }} - {{ zone.nombre }}
     </h1>
 
     <!-- NPCs disponibles -->
     <section class="npc-section">
-      <h2>NPCs disponibles</h2>
+      <h2>NPCs Disponibles</h2>
       <ul>
         <li v-for="npc in npcs" :key="npc.nombre">
           {{ npc.nombre }} - {{ npc.rol }}
           <button class="npc-btn" @click="interactuarNPC(npc.nombre)">
-            Interactuar
+            Hablar
           </button>
         </li>
       </ul>
@@ -19,7 +19,7 @@
 
     <!-- Entrenadores online -->
     <section class="trainers-section">
-      <h2>Entrenadores en línea</h2>
+      <h2>Entrenadores Online</h2>
       <ul>
         <li v-for="e in entrenadoresOnline" :key="e.nombre">
           {{ e.nombre }} - {{ e.estado }}
@@ -35,14 +35,14 @@
     <!-- Acciones rápidas -->
     <section class="actions-section">
       <button @click="iniciarCaptura">Capturar Pokémon</button>
-      <button @click="verMisiones">Ver misiones</button>
+      <button @click="verMisiones">Ver Misiones</button>
     </section>
 
     <button class="back-btn" @click="volverAlMapa">
-      ⬅ Volver
+      Atrás
     </button>
     <button class="pvp-btn" @click="$router.push('/pvp')">
-  ⚔ Ir a PVP
+  ⚔ Batalla
 </button>
   </div>
 </template>
